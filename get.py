@@ -71,6 +71,6 @@ with rq.Session() as sesh:
     #download the file
     if down == "y":
         filename = simpledialog.askstring("Input", "what is your filename?")
-        with open(f"{filename}.html", "w", encoding="utf-8") as f:
+        with open(f"html/{filename}.html", "w", encoding="utf-8") as f:
             f.write(res_text)
     print(res_text)
